@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Place an Order - Fresh Fruits Market</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="order.css">
+</head>
+
+<body>
+
+    <!-- menu buttons, they use the goTo function from script.js -->
+    <div class="menu">
+        <button onclick="goTo('index.html')">Home</button>
+        <button onclick="goTo('order.html')">Order</button>
+        <button onclick="goTo('branches.html')">Branches</button>
+    </div>
+
+    <img class="banner" src="WhatsApp Image1 2026-12-11 at 10.27.51 PM.jpeg" alt="Fresh fruits arranged for sale at a market, displayed against a vibrant produce stall backdrop with a welcoming, fresh atmosphere">
+
+    <div class="content">
+
+    <h1>PLACE YOUR ORDER</h1>
+
+    <p class="center">Choose the fruits and quantities you want. You can see our prices on the home page.</p>
+
+    <p class="center">
+        <button onclick="goTo('index.html')">Return to Homepage</button>
+    </p>
+
+    <form action="#" method="post">
+
+        <h3>ORDER FORM</h3>
+
+        <input type="checkbox" name="fruits" value="Apples"> Apples
+        <select name="apple_quantity">
+            <option value="">CHOOSE QUANTITY</option>
+            <option value="10">10 PIECES</option>
+            <option value="50">50 PIECES</option>
+            <option value="100">100 PIECES</option>
+        </select>
+        <br>
+        <br>
+        <input type="checkbox" name="fruits" value="Bananas"> Bananas
+        <select name="banana_quantity">
+            <option value="">CHOOSE QUANTITY</option>
+            <option value="10">10 PIECES</option>
+            <option value="50">50 PIECES</option>
+            <option value="100">100 PIECES</option>
+        </select>
+        <br>
+        <br>
+        <input type="checkbox" name="fruits" value="Oranges"> Oranges
+        <select name="orange_quantity">
+            <option value="">CHOOSE QUANTITY</option>
+            <option value="10">10 PIECES</option>
+            <option value="50">50 PIECES</option>
+            <option value="100">100 PIECES</option>
+        </select>
+        <br>
+        <br>
+        <input type="checkbox" name="fruits" value="Grapes"> Grapes
+        <select name="grape_quantity">
+            <option value="">CHOOSE QUANTITY</option>
+            <option value="10">10 PIECES</option>
+            <option value="50">50 PIECES</option>
+            <option value="100">100 PIECES</option>
+        </select>
+        <br>
+        <br>
+        <input type="checkbox" name="fruits" value="Mangoes"> Mangoes
+        <select name="mango_quantity">
+            <option value="">CHOOSE QUANTITY</option>
+            <option value="10">10 PIECES</option>
+            <option value="50">50 PIECES</option>
+            <option value="100">100 PIECES</option>
+        </select>
+        <br>
+        <br>
+        <input type="checkbox" name="fruits" value="Pineapples"> Pineapples
+        <select name="pineapple_quantity">
+            <option value="">CHOOSE QUANTITY</option>
+            <option value="10">10 PIECES</option>
+            <option value="50">50 PIECES</option>
+            <option value="100">100 PIECES</option>
+        </select>
+        <br>
+        <br>
+        <input type="checkbox" name="fruits" value="Watermelons"> Watermelons
+        <select name="watermelon_quantity">
+            <option value="">CHOOSE QUANTITY</option>
+            <option value="10">10 PIECES</option>
+            <option value="50">50 PIECES</option>
+            <option value="100">100 PIECES</option>
+        </select>
+        <br>
+        <br>
+        <input type="checkbox" name="fruits" value="Strawberries"> Strawberries
+        <select name="strawberry_quantity">
+            <option value="">CHOOSE QUANTITY</option>
+            <option value="10">10 PIECES</option>
+            <option value="50">50 PIECES</option>
+            <option value="100">100 PIECES</option>
+        </select>
+        <br>
+        <br>
+        <input type="checkbox" name="fruits" value="Blueberries"> Blueberries
+        <select name="blueberry_quantity">
+            <option value="">CHOOSE QUANTITY</option>
+            <option value="10">10 PIECES</option>
+            <option value="50">50 PIECES</option>
+            <option value="100">100 PIECES</option>
+        </select>
+        <br>
+        <br>
+
+        <h3>YOUR DELIVERY INFORMATION</h3>
+
+        Full name <br>
+        <input type="text" name="name" placeholder="Enter your full name" required>
+        <br>
+        <br>
+        Phone number <br>
+        <input type="tel" name="phone" required>
+        <br>
+        <br>
+        Email Address <br>
+        <input type="email" name="email">
+        <br>
+        <br>
+        Branch <br>
+        <select name="branch">
+            <option>Accra</option>
+            <option>Kumasi</option>
+            <option>Cape Coast</option>
+            <option>Sunyani</option>
+        </select>
+        <br>
+        <br>
+        Payment Method <br>
+        <select name="payment">
+            <option>CASH</option>
+            <option>MOBILE MONEY</option>
+            <option>CREDIT CARD</option>
+            <option>BANK TRANSFER</option>
+        </select>
+
+        <h3>CHOOSE DELIVERY METHOD</h3>
+
+        <input type="radio" name="delivery" value="Home Delivery"> Home Delivery
+        <br>
+        <input type="radio" name="delivery" value="Pickup"> Pickup
+        <br>
+        <input type="radio" name="delivery" value="Express Delivery"> Express Delivery
+        <br>
+        <br>
+
+        <input type="submit" value="Submit Order">
+        <input type="reset" value="Reset Form">
+
+    </form>
+
+    </div>
+
+    <hr>
+
+    <p class="footer"><b>FOR FURTHER INFORMATION CONTACT:</b></p>
+    <p class="footer">(+233) 592 495 232</p>
+
+    <script src="script.js"></script>
+</body>
+</html>

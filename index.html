@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Fresh Fruits Market</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- menu buttons, they use the goTo function from script.js -->
+    <div class="menu">
+        <button onclick="goTo('index.html')">Home</button>
+        <button onclick="goTo('order.html')">Order</button>
+        <button onclick="goTo('branches.html')">Branches</button>
+    </div>
+
+    <img class="banner" src="WhatsApp Image1 2026-12-11 at 10.27.51 PM.jpeg" alt="Fresh fruits arranged for sale at a market, displayed against a vibrant produce stall backdrop with a welcoming, fresh atmosphere">
+
+    <div class="content">
+
+    <h1>WELCOME TO FRESH FRUITS MARKET</h1>
+
+    <p>We are a leading supplier of fresh fruits, committed to providing high-quality produce to our customers. Our selection includes a wide variety of fruits sourced from trusted farms and suppliers. We prioritize freshness, taste, and nutritional value in every fruit we offer.</p>
+
+    <h2>Our Services</h2>
+
+    <ul>
+        <li>We offer a variety of fresh fruits at affordable prices</li>
+        <li>We provide seedlings of fruits for those who want to grow their own fruits at home</li>
+        <li>Our services include delivery and packaging of fruits for events and special occasions</li>
+        <li>We also provide nutritional information and tips on how to store and consume fruits for maximum health benefits</li>
+    </ul>
+
+    <h2>Our Products</h2>
+
+    <ul class="products">
+        <li>
+            <b>APPLES</b><br>
+            <img src="WhatsApp Image9 2026-11-24 at 12.43.29 AM.jpeg" width="200" height="200" alt="Apples">
+        </li>
+        <li>
+            <b>BANANAS</b><br>
+            <img src="WhatsApp Image8 2026-11-24 at 12.43.29 AM.jpeg" width="200" height="200" alt="Bananas">
+        </li>
+        <li>
+            <b>ORANGES</b><br>
+            <img src="WhatsApp Image7 2026-11-24 at 12.43.28 AM.jpeg" width="200" height="200" alt="Oranges">
+        </li>
+        <li>
+            <b>GRAPES</b><br>
+            <img src="WhatsApp Image6 2026-11-24 at 12.43.28 AM.jpeg" width="200" height="200" alt="Grapes">
+        </li>
+        <li>
+            <b>MANGOES</b><br>
+            <img src="WhatsApp Image3 2026-11-24 at 12.43.28 AM.jpeg" width="200" height="200" alt="Mangoes">
+        </li>
+        <li>
+            <b>PINEAPPLES</b><br>
+            <img src="WhatsApp Image5 2026-11-24 at 12.43.28 AM.jpeg" width="200" height="200" alt="Pineapples">
+        </li>
+        <li>
+            <b>WATERMELONS</b><br>
+            <img src="WhatsApp Image4 2026-11-24 at 12.43.28 AM.jpeg" width="200" height="200" alt="Watermelons">
+        </li>
+        <li>
+            <b>STRAWBERRIES</b><br>
+            <img src="WhatsApp Image2 2026-12-11 at 10.28.12 PM.jpeg" width="200" height="200" alt="Strawberries">
+        </li>
+        <li>
+            <b>BLUEBERRIES</b><br>
+            <img src="WhatsApp Image10 2026-11-24 at 12.43.27 AM.jpeg" width="200" height="200" alt="Blueberries">
+        </li>
+    </ul>
+
+    <h2>PRICE LIST</h2>
+
+    <table>
+        <tr>
+            <th>FRUITS</th>
+            <th>10 PIECES ($)</th>
+            <th>50 PIECES ($)</th>
+            <th>100 PIECES ($)</th>
+        </tr>
+            <tr>
+                <td>Apples</td>
+                <td>50</td>
+                <td>250</td>
+                <td>500</td>
+            </tr>
+            <tr>
+                <td>Bananas</td>
+                <td>50</td>
+                <td>250</td>
+                <td>500</td>
+            </tr>
+            <tr>
+                <td>Oranges</td>
+                <td>50</td>
+                <td>250</td>
+                <td>500</td>
+            </tr>
+            <tr>
+                <td>Grapes</td>
+                <td>50</td>
+                <td>250</td>
+                <td>500</td>
+            </tr>
+            <tr>
+                <td>Mangoes</td>
+                <td>50</td>
+                <td>250</td>
+                <td>500</td>
+            </tr>
+            <tr>
+                <td>Pineapples</td>
+                <td>50</td>
+                <td>250</td>
+                <td>500</td>
+            </tr>
+            <tr>
+                <td>Watermelons</td>
+                <td>50</td>
+                <td>250</td>
+                <td>500</td>
+            </tr>
+            <tr>
+                <td>Strawberries</td>
+                <td>50</td>
+                <td>250</td>
+                <td>500</td>
+            </tr>
+            <tr>
+                <td>Blueberries</td>
+                <td>50</td>
+                <td>250</td>
+                <td>500</td>
+            </tr>
+    </table>
+
+    <h2>PLACE YOUR ORDER</h2>
+
+    <form action="#" method="post">
+
+        <h3>ORDER FORM</h3>
+
+        <input type="checkbox" name="fruits" value="Apples"> Apples
+        <select name="apple_quantity">
+            <option value="">CHOOSE QUANTITY</option>
+            <option value="10">10 PIECES</option>
+            <option value="50">50 PIECES</option>
+            <option value="100">100 PIECES</option>
+        </select>
+        <br>
+        <br>
+        <input type="checkbox" name="fruits" value="Bananas"> Bananas
+        <select name="banana_quantity">
+            <option value="">CHOOSE QUANTITY</option>
+            <option value="10">10 PIECES</option>
+            <option value="50">50 PIECES</option>
+            <option value="100">100 PIECES</option>
+        </select>
+        <br>
+        <br>
+        <input type="checkbox" name="fruits" value="Oranges"> Oranges
+        <select name="orange_quantity">
+            <option value="">CHOOSE QUANTITY</option>
+            <option value="10">10 PIECES</option>
+            <option value="50">50 PIECES</option>
+            <option value="100">100 PIECES</option>
+        </select>
+        <br>
+        <br>
+        <input type="checkbox" name="fruits" value="Grapes"> Grapes
+        <select name="grape_quantity">
+            <option value="">CHOOSE QUANTITY</option>
+            <option value="10">10 PIECES</option>
+            <option value="50">50 PIECES</option>
+            <option value="100">100 PIECES</option>
+        </select>
+        <br>
+        <br>
+        <input type="checkbox" name="fruits" value="Mangoes"> Mangoes
+        <select name="mango_quantity">
+            <option value="">CHOOSE QUANTITY</option>
+            <option value="10">10 PIECES</option>
+            <option value="50">50 PIECES</option>
+            <option value="100">100 PIECES</option>
+        </select>
+        <br>
+        <br>
+        <input type="checkbox" name="fruits" value="Pineapples"> Pineapples
+        <select name="pineapple_quantity">
+            <option value="">CHOOSE QUANTITY</option>
+            <option value="10">10 PIECES</option>
+            <option value="50">50 PIECES</option>
+            <option value="100">100 PIECES</option>
+        </select>
+        <br>
+        <br>
+        <input type="checkbox" name="fruits" value="Watermelons"> Watermelons
+        <select name="watermelon_quantity">
+            <option value="">CHOOSE QUANTITY</option>
+            <option value="10">10 PIECES</option>
+            <option value="50">50 PIECES</option>
+            <option value="100">100 PIECES</option>
+        </select>
+        <br>
+        <br>
+        <input type="checkbox" name="fruits" value="Strawberries"> Strawberries
+        <select name="strawberry_quantity">
+            <option value="">CHOOSE QUANTITY</option>
+            <option value="10">10 PIECES</option>
+            <option value="50">50 PIECES</option>
+            <option value="100">100 PIECES</option>
+        </select>
+        <br>
+        <br>
+        <input type="checkbox" name="fruits" value="Blueberries"> Blueberries
+        <select name="blueberry_quantity">
+            <option value="">CHOOSE QUANTITY</option>
+            <option value="10">10 PIECES</option>
+            <option value="50">50 PIECES</option>
+            <option value="100">100 PIECES</option>
+        </select>
+        <br>
+        <br>
+
+        <h3>YOUR DELIVERY INFORMATION</h3>
+
+        Full name <br>
+        <input type="text" name="name" placeholder="Enter your full name" required>
+        <br>
+        <br>
+        Phone number <br>
+        <input type="tel" name="phone" required>
+        <br>
+        <br>
+        Email Address <br>
+        <input type="email" name="email">
+        <br>
+        <br>
+        Payment Method <br>
+        <select name="payment">
+            <option>CASH</option>
+            <option>MOBILE MONEY</option>
+            <option>CREDIT CARD</option>
+            <option>BANK TRANSFER</option>
+        </select>
+
+        <h3>CHOOSE DELIVERY METHOD</h3>
+
+        <input type="radio" name="delivery" value="Home Delivery"> Home Delivery
+        <br>
+        <input type="radio" name="delivery" value="Pickup"> Pickup
+        <br>
+        <input type="radio" name="delivery" value="Express Delivery"> Express Delivery
+        <br>
+        <br>
+
+        <input type="submit" value="Submit Order">
+        <input type="reset" value="Reset Form">
+
+    </form>
+
+    </div>
+
+    <hr>
+
+    <p class="footer"><b>FOR FURTHER INFORMATION CONTACT:</b></p>
+    <p class="footer">(+233) 592 495 232</p>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+/* style for the branches page */
+
+.branch {
+    background-color: white;
+    border: 2px solid green;
+    width: 250px;
+    display: inline-block;
+    vertical-align: top;
+    padding: 10px 20px;
+    margin: 10px;
+}
+
+.branch h2 {
+    margin-top: 5px;
+}
